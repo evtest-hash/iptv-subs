@@ -1,0 +1,85 @@
+{
+  "_comment": "tv/iptv.m3u 的上游源列表：顺序 = 线路优先级（靠前优先）。kind 决定该源的分类映射规则（见 scripts/build.py）。",
+  "max_urls_per_channel": 4,
+  "sources": [
+    {
+      "name": "gd-simple",
+      "kind": "shao",
+      "url": "https://tv.shaowt.com/gd-unicom-simple.m3u",
+      "note": "ShaoWentao/iptv-sources 广东联通单播 简化版（每台一条最优线路）"
+    },
+    {
+      "name": "gd-main",
+      "kind": "shao",
+      "url": "https://tv.shaowt.com/gd-unicom.m3u",
+      "note": "ShaoWentao/iptv-sources 广东联通单播 主源（多线路，补备用线）"
+    },
+    {
+      "name": "gz-iptv",
+      "kind": "gz",
+      "url": "https://cdn.jsdelivr.net/gh/Patrick-cpx/gz-iptv@main/gz.m3u",
+      "url_fallback": "https://raw.githubusercontent.com/Patrick-cpx/gz-iptv/main/gz.m3u",
+      "note": "Patrick-cpx/gz-iptv 广州联通实测清单：补港澳台/广东本地/4K，同时做备用线"
+    },
+    {
+      "name": "allvinhsw",
+      "kind": "allvinhsw",
+      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/%E5%85%A8%E9%87%8F.m3u",
+      "note": "allvinhsw/iptv-live verified 快照：垫底备用"
+    },
+    {
+      "name": "o5fei-cctv",
+      "kind": "o5fei",
+      "force_category": "央视",
+      "url": "https://raw.githubusercontent.com/o5fei/iptv-sources/main/dist/cctv.m3u"
+    },
+    {
+      "name": "o5fei-satellite",
+      "kind": "o5fei",
+      "force_category": "卫视",
+      "url": "https://raw.githubusercontent.com/o5fei/iptv-sources/main/dist/satellite.m3u"
+    },
+    {
+      "name": "o5fei-local",
+      "kind": "o5fei",
+      "force_category": "地方",
+      "url": "https://raw.githubusercontent.com/o5fei/iptv-sources/main/dist/local.m3u"
+    },
+    {
+      "name": "o5fei-hktw",
+      "kind": "o5fei",
+      "force_category": "港澳台",
+      "url": "https://raw.githubusercontent.com/o5fei/iptv-sources/main/dist/hktw.m3u"
+    },
+    {
+      "name": "o5fei-movie",
+      "kind": "o5fei",
+      "force_category": "电影",
+      "url": "https://raw.githubusercontent.com/o5fei/iptv-sources/main/dist/movie.m3u"
+    },
+    {
+      "name": "o5fei-sports",
+      "kind": "o5fei",
+      "force_category": "体育",
+      "url": "https://raw.githubusercontent.com/o5fei/iptv-sources/main/dist/sports.m3u"
+    },
+    {
+      "name": "o5fei-music",
+      "kind": "o5fei",
+      "force_category": "音乐",
+      "url": "https://raw.githubusercontent.com/o5fei/iptv-sources/main/dist/music.m3u"
+    },
+    {
+      "name": "o5fei-kids",
+      "kind": "o5fei",
+      "force_category": "少儿",
+      "url": "https://raw.githubusercontent.com/o5fei/iptv-sources/main/dist/kids.m3u"
+    },
+    {
+      "name": "vbskycn",
+      "kind": "vbskycn",
+      "url": "https://raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
+      "note": "vbskycn/iptv：垫底备用"
+    }
+  ]
+}
